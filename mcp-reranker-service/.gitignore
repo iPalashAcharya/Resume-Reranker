@@ -1,0 +1,111 @@
+# =========================
+# Python basics
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# =========================
+# Virtual environments
+# =========================
+venv/
+.env/
+.venv/
+ENV/
+env/
+
+# =========================
+# Environment variables
+# =========================
+.env
+.env.*
+*.env
+
+# =========================
+# Logs & runtime files
+# =========================
+*.log
+logs/
+*.pid
+*.out
+*.err
+
+# =========================
+# Build / packaging
+# =========================
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+
+# =========================
+# Jupyter / notebooks
+# =========================
+.ipynb_checkpoints
+
+# =========================
+# IDE / Editor files
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# =========================
+# MCP / LLM specific
+# =========================
+
+# Embedding/vector stores
+*.faiss
+*.pkl
+*.pickle
+*.db
+*.sqlite3
+chroma/
+chromadb/
+vectorstore/
+index/
+
+# Cached documents / chunks
+cache/
+chunks/
+processed_docs/
+
+# Model files (if local)
+models/
+*.bin
+*.gguf
+*.onnx
+
+# HuggingFace / transformers cache
+.cache/
+huggingface/
+hf_cache/
+
+# =========================
+# API keys / secrets
+# =========================
+secrets.json
+credentials.json
+*.key
+
+# =========================
+# Docker (optional)
+# =========================
+docker-compose.override.yml
+
+# =========================
+# Testing / coverage
+# =========================
+.coverage
+htmlcov/
+.pytest_cache/
+
+# =========================
+# Misc
+# =========================
+tmp/
+temp/
